@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <title>AI Oken</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="AI Oken home">
+        <span class="brand-mark">AO</span>
+        <span>AI Oken</span>
+      </a>
+
+      <nav class="nav">
+        <button class="nav-link active" id="homeBtn"><span class="nav-icon">⌂</span>Home</button>
+        <button class="nav-link" id="historyBtn"><span class="nav-icon">◷</span>History</button>
+        <button class="nav-link" id="settingsBtn"><span class="nav-icon">⚙</span>Settings</button>
+        <button class="nav-link" id="aboutBtn"><span class="nav-icon">ⓘ</span>About</button>
+      </nav>
+      <div class="history-list" id="historyList"></div>
+
+      <div class="sidebar-bottom">
+        <button class="side-action" id="newChatBtn"><span class="plus">+</span>New Chat</button>
+        <button class="side-action" id="keshulaBtn"><span class="plus">+</span>Keshula uchun</button>
+        <div class="profile">
+          <div class="avatar">G</div>
+          <div class="profile-copy"><strong>Guest</strong><span>Free Plan</span></div>
+          <span class="profile-arrow">›</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <span class="mobile-brand">AI Oken</span>
+        <button class="theme-toggle" id="themeBtn" aria-label="Toggle theme">☼</button>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=500&q=85" alt="Abstract digital technology artwork">
+          </div>
+          <h1>Welcome to <span>AI Oken!</span></h1>
+          <p class="subtitle">Your personal AI assistant. Ask me anything!</p>
+
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Объясни сложную тему простыми словами."><span class="suggestion-icon sparkle">✦</span><span>Explain something<br>simply</span></button>
+            <button class="suggestion" data-prompt="Помоги написать код и объясни его."><span class="suggestion-icon code">&lt;/&gt;</span><span>Write some code</span></button>
+            <button class="suggestion" data-prompt="Предложи несколько интересных идей."><span class="suggestion-icon bulb">♧</span><span>Give me ideas</span></button>
+            <button class="suggestion" data-prompt="Расскажи интересный факт."><span class="suggestion-icon chat">▢</span><span>Tell me a fun fact</span></button>
+          </div>
+        </div>
+
+        <section class="chat-area" id="chatArea" aria-live="polite"></section>
+
+        <div class="composer-wrap">
+          <form class="composer" id="chatForm">
+            <textarea id="messageInput" rows="1" placeholder="Type a message..." aria-label="Type a message"></textarea>
+            <button class="send-btn" type="submit" aria-label="Send message">➤</button>
+          </form>
+          <p class="disclaimer" id="statusText">AI Oken can make mistakes. Check important information.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
